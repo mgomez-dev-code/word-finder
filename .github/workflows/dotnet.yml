@@ -1,16 +1,16 @@
 name: .NET CI
 on:
   workflow_dispatch:
-    push:
-      branches: [main]
-      paths-ignore:
-        - "**/*.md"
-        - "docs/**"
-    pull_request:
-      branches: [main]
-      paths-ignore:
-        - "**/*.md"
-        - "docs/**"
+  push:
+    branches: [main]
+    paths-ignore:
+      - "**/*.md"
+      - "docs/**"
+  pull_request:
+    branches: [main]
+    paths-ignore:
+      - "**/*.md"
+      - "docs/**"
 
 jobs:
   build-and-test:
