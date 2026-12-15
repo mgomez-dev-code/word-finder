@@ -3,12 +3,11 @@
 ![.NET](https://img.shields.io/badge/.NET-8-512BD4?logo=dotnet&logoColor=white)
 ![Language: C#](https://img.shields.io/badge/Language-C%23-239120?logo=csharp&logoColor=white)
 ![Tests: xUnit](https://img.shields.io/badge/Tests-xUnit-6aa84f)
-[![.NET CI](https://github.com/mgomez-dev-code/WordFinder/actions/workflows/dotnet.yml/badge.svg)](https://github.com/mgomez-dev-code/WordFinder/actions/workflows/dotnet.yml)
+[![.NET CI](https://github.com/mgomez-dev-code/word-finder/actions/workflows/dotnet.yml/badge.svg)](https://github.com/mgomez-dev-code/word-finder/actions/workflows/dotnet.yml)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green)
 
 A small library + console sample to search a character matrix for the **Top 10 most repeated words** coming from a word stream.  
 Matches are scanned **horizontally (left→right)** and **vertically (top→bottom)**.
-
 
 ## Features
 
@@ -66,7 +65,7 @@ Result
 - For every word in the input stream, increments its count if it exists in that set.
 - Finally sorts by **count desc**, then **word asc**, and takes **Top 10**.
 
-*Complexity (sketch):* building the set is roughly `O(R*C*(R+C))` substrings with hashing; lookups are `O(1)` average per stream item.
+_Complexity (sketch):_ building the set is roughly `O(R*C*(R+C))` substrings with hashing; lookups are `O(1)` average per stream item.
 
 ## Notes
 
